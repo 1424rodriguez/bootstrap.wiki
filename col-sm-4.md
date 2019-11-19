@@ -3,6 +3,7 @@ Te lo alinea en las columnas que indiques en la operacion
 <div class="col-sm-4">
 ```
 EJEMPLO
+```
 <tbody>
             <tr>
               <td>JavaScript</td>
@@ -17,3 +18,4 @@ EJEMPLO
         </table>
       </div>
     </div>
+```
